@@ -1,8 +1,8 @@
 # 🎓 Dong-A University CSE
 
-> 동아대학교 컴퓨터공학과의 수강 과목과 교내 학회 활동 자료를 학기별로 정리한 저장소입니다.
+> 동아대학교 컴퓨터공학과의 수업, 프로젝트, 교내외 활동을 학기별로 정리한 저장소입니다.
 
-2026학년도 1학기의 C/C++ Beginner Study와 Python Programming, 2학기의 LinuxSystem·코딩의기초와문제해결·창의공학설계(AdventureDesign) 기록을 포함합니다.
+2026학년도에 진행한 C/C++ 스터디, Python·C 프로그래밍과 Linux 실습, 학기 프로젝트를 모았습니다. 2027학년도 1학기 기록은 학과 교과과정표를 바탕으로 초안을 작성했습니다.
 
 <br>
 
@@ -13,8 +13,8 @@
 | **University** | 동아대학교 |
 | **Major** | 컴퓨터공학과 |
 | **Period** | 2026.03 ~ |
-| **Semesters** | 1학년 1학기, 1학년 2학기 |
-| **Records** | 과목 4개, 학회 스터디 1개 |
+| **Semesters** | 1학년 1·2학기 기록, 2학년 1학기 초안 |
+| **Records** | 과목 4개, 활동 3개 |
 
 <br>
 
@@ -33,11 +33,17 @@
 
 | Course | Type | Main Contents | Link |
 | :-- | :-- | :-- | :-- |
-| LinuxSystem | 전공선택 | 사용자·권한 관리, WSLg 실습, Linux 파일·디렉터리 명령과 `vi` 편집 | [README](1-2/linux-system) |
-| 코딩의기초와문제해결 | 기초과학및수학 | C 프로그램 구조, 자료형, 표준 입출력과 서식 지정 | [README](1-2/coding-basics-and-problem-solving) |
-| 창의공학설계(AdventureDesign) | 전공선택 | 프로그래밍 기초 이론, C 자료형·입출력·연산과 Chapter 퀴즈 | [README](1-2/adventure-design) |
+| LinuxSystem | 전공선택 | WSLg, 파일·프로세스 관리, Bash, GCC·Makefile, SSH, Apache 웹 서버 | [README](1-2/linux-system) |
+| 코딩의기초와문제해결 | 기초과학및수학 | C 입출력과 제어문부터 함수·배열·포인터·동적 메모리·구조체까지 | [README](1-2/coding-basics-and-problem-solving) |
+| 창의공학설계(AdventureDesign) | 전공선택 | C 실습과 장별 연습문제, 일정 검색·추천 프로젝트 [약속ZIP](1-2/adventure-design/project) | [README](1-2/adventure-design) |
 
-[1학년 2학기 전체 기록](1-2)
+[1학년 2학기 전체 기록](1-2)에는 AI Innovation Week DevDay 기초트랙 최우수상과 Apache Airflow 오픈소스 기여 기록도 담았습니다.
+
+### 2학년 1학기
+
+2027학년도 1학기 수강 준비와 학습 기록을 위한 초안입니다.
+
+[2학년 1학기 README 초안](2-1)
 
 <br>
 
@@ -51,7 +57,10 @@ donga-univ-cse/
 ├── 1-2/
 │   ├── linux-system/
 │   ├── coding-basics-and-problem-solving/
-│   └── adventure-design/
+│   ├── adventure-design/
+│   └── apache-airflow-open-source-special-lecture/
+├── 2-1/
+│   └── README.md
 └── README.md
 ```
 
@@ -61,3 +70,4 @@ donga-univ-cse/
 
 - [1학년 1학기](1-1)
 - [1학년 2학기](1-2)
+- [2학년 1학기](2-1)

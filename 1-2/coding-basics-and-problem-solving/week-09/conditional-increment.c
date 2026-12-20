@@ -8,7 +8,7 @@ int main()
 	printf("i 값 입력: ");
 	scanf("%d", &i);
 
-	if (i == 3) { 
+	if (i == 3) {
 		a++;
 	}
 

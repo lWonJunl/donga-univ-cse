@@ -2,7 +2,7 @@
 
 > 1학년 2학기에 수강한 과목의 학습 자료와 실습 기록입니다.
 
-LinuxSystem, 코딩의기초와문제해결, 창의공학설계(AdventureDesign)의 주차별 수업 내용과 실습 코드를 정리합니다.
+LinuxSystem, 코딩의기초와문제해결, 창의공학설계(AdventureDesign)의 주차별 실습과 학기 프로젝트를 정리했습니다. 교내 DevDay와 Apache Airflow 오픈소스 특강 참여 기록도 함께 담았습니다.
 
 <br>
 
@@ -12,7 +12,7 @@ LinuxSystem, 코딩의기초와문제해결, 창의공학설계(AdventureDesign)
 | :-- | :-- |
 | **Semester** | 2026학년도 2학기 |
 | **Courses** | LinuxSystem, 코딩의기초와문제해결, 창의공학설계(AdventureDesign) |
-| **Records** | 3개 |
+| **Records** | 수강 과목 3개, 활동 기록 2개 |
 
 <br>
 
@@ -20,9 +20,9 @@ LinuxSystem, 코딩의기초와문제해결, 창의공학설계(AdventureDesign)
 
 | Course | Type | Main Contents | Link |
 | :-- | :-- | :-- | :-- |
-| LinuxSystem | 전공선택 | 사용자·권한 관리, 파일·프로세스 관리, 쉘과 Bash 스크립트 | [README](linux-system) |
-| 코딩의기초와문제해결 | 기초과학및수학 | C 입출력·자료형·연산자·조건문·반복문과 포인터 기초 | [README](coding-basics-and-problem-solving) |
-| 창의공학설계(AdventureDesign) | 전공선택 | C 입출력·조건문·반복문·배열과 Chapter 퀴즈 | [README](adventure-design) |
+| LinuxSystem | 전공선택 | WSLg, 파일·프로세스 관리, Bash, 패키지와 빌드, SSH, Apache 웹 서버 실습 11차시 | [README](linux-system) |
+| 코딩의기초와문제해결 | 기초과학및수학 | C 입출력·제어문, 함수·배열·포인터, 동적 메모리·문자열·구조체 실습 파일 168개 | [README](coding-basics-and-problem-solving) |
+| 창의공학설계(AdventureDesign) | 전공선택 | C 주차별 실습 23개, 장별 연습문제 33개, 학기 프로젝트 [약속ZIP](adventure-design/project) | [README](adventure-design) |
 
 <br>
 
@@ -69,6 +69,7 @@ LinuxSystem, 코딩의기초와문제해결, 창의공학설계(AdventureDesign)
 ## 🔗 Navigation
 
 - [저장소 대표 README](../README.md)
-- [LinuxSystem](linux-system)
+- [창의공학설계](adventure-design)
+- [글로벌 오픈소스 개발자 되기: Apache Airflow 실전 기여 A to Z](apache-airflow-open-source-special-lecture)
 - [코딩의기초와문제해결](coding-basics-and-problem-solving)
-- [창의공학설계(AdventureDesign)](adventure-design)
+- [Linux System](linux-system)

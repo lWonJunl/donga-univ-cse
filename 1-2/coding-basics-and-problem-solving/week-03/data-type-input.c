@@ -1,22 +1,29 @@
 #include <stdio.h>
 
-int main(void) {
-    int integerVal;
-    char charVal;
-    double doubleVal;
+int main()
+{
+    char ch;
+    char str[10];
+    int i;
+    float f;
 
-    printf("정수를 입력하세요 : ");
-    scanf("%d", &integerVal);
+    printf("문자를 입력하세요: ");
+    scanf("%c", &ch);
 
-    printf("문자를 입력하세요 : ");
-    scanf(" %c", &charVal);
+    printf("문자열을 입력하세요: ");
+    scanf("%s", str);
 
-    printf("실수를 입력하세요 : ");
-    scanf(" %lf", &doubleVal);
+    printf("입력받은 문자: %c\n", ch);
+    printf("입력받은 문자열: %s\n", str);
 
-    printf("\n입력받은 정수 : %d\n", integerVal);
-    printf("입력받은 문자 : %c\n", charVal);
-    printf("입력받은 실수 : %lf\n", doubleVal);
+    printf("정수를 입력하세요: ");
+    scanf("%d", &i);
+
+    printf("실수를 입력하세요: ");
+    scanf("%f", &f);
+
+    printf("입력받은 정수: %d\n", i);
+    printf("입력받은 실수: %f\n", f);
 
     return 0;
 }

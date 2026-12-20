@@ -1,10 +1,14 @@
 # 12주차 2차시
 
+> 수업 날짜: `2026-11-18`
+
 ## 실습 기록
 
 - 환경: `Ubuntu WSL 26.04 LTS`
 
 ### 실습 1. APT 패키지 관리
+
+#### 실행한 명령어
 
 ```console
 $ command -v tree
@@ -24,6 +28,8 @@ $ command -v tree
 
 ### 실습 2. dpkg로 패키지 조사
 
+#### 실행한 명령어와 결과
+
 ```console
 $ dpkg -l bash
 ii  bash  5.3-2ubuntu1  amd64  GNU Bourne Again SHell
@@ -40,6 +46,8 @@ bash: /usr/bin/bash
 ---
 
 ### 실습 3. tar 아카이브 생성과 복원
+
+#### 실행한 명령어
 
 ```console
 $ mkdir -p ~/chap09/data/sub
@@ -59,6 +67,8 @@ $ tree data restore
 ---
 
 ### 실습 4. 압축 형식 비교
+
+#### 실행한 명령어와 결과
 
 ```console
 $ tar -czf data.tar.gz data/
@@ -81,6 +91,8 @@ $ tree restore-gz
 
 ### 실습 5. GCC 다중 모듈 컴파일
 
+#### 실행한 명령어와 결과
+
 ```console
 $ gcc -c main.c
 $ gcc -c calc.c
@@ -99,6 +111,8 @@ $ ./program
 ---
 
 ### 실습 6. Makefile 자동 빌드
+
+#### 실행한 명령어와 결과
 
 ```console
 $ make clean

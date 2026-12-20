@@ -24,6 +24,6 @@ int main()
 	else {
 		grades = 'F';
 	} printf("학점은: %c \n", grades);
-	
+
 	return 0;
 }

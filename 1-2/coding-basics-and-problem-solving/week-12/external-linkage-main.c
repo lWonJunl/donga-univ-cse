@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-extern int sharedVar; // 외부 연결 변수 사용 선언 
+extern int sharedVar;
 
-void displaySharedVar(void); // 외부 연결 함수 선언
+void displaySharedVar(void);
 
 int main()
 {

@@ -1,14 +1,14 @@
 #include <stdio.h>
-int main() 
+int main()
 {
-	int mainVar = 5; // main() 함수의 지역변수
+	int mainVar = 5;
 	printf("main 함수의 초기 mainVar = %d\n", mainVar);
 
 	{
-		int blockVar = 10; // 중첩 블록의 지역변수
+		int blockVar = 10;
 		printf("블록 안에서 blockVar = %d\n", blockVar);
 
-		mainVar = 20; // main() 함수의 지역변숫값 변경
+		mainVar = 20;
 		printf("블록 안에서 변경된 mainVar = %d\n", mainVar);
 	}
 

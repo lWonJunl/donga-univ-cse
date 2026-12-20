@@ -1,10 +1,14 @@
 # 11주차 2차시
 
+> 수업 날짜: `2026-11-11`
+
 ## 실습 기록
 
 - 환경: `Ubuntu WSL 26.04 LTS`
 
 ### 실습 1. 산술 확장
+
+#### 실행한 명령어와 결과
 
 ```console
 $ bash arithmetic.bash
@@ -27,6 +31,8 @@ $ bash arithmetic.bash
 ---
 
 ### 실습 3. 여러 경로 검사
+
+#### 실행한 명령어와 결과
 
 ```console
 $ touch hello.bash
@@ -56,6 +62,8 @@ test_file.txt : 일반 파일
 ---
 
 ### 실습 5. 실행 추적과 오류 수정
+
+#### 실행한 명령어와 결과
 
 ```console
 $ bash -v menu.bash

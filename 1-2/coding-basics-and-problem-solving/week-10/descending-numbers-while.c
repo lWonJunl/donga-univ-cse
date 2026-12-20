@@ -5,7 +5,7 @@ int main()
 {
 	int n, lineCnt;
 
-	printf("1~100 사이 정수 입력: ");
+	printf("1~100 사이 숫자 입력: ");
 	scanf("%d", &n);
 
 	if (n > 100) n = 100;

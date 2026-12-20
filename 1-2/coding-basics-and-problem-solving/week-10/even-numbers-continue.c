@@ -8,6 +8,6 @@ int main()
 			continue;
 		}
 		printf("%d\n", i);
-	}	
+	}
 	return 0;
 }

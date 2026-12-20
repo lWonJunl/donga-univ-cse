@@ -7,7 +7,7 @@ int main()
 
 	printf("\n현재 상태 (0: 동전 투입, 1: 음료 선택, 2: 음료 제공, 3: 대기로 돌아가기) : ");
 	scanf("%d", &currentState);
-	
+
 	switch (currentState) {
 	case 0:
 		printf("대기 중\n");
