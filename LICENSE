@@ -1,0 +1,45 @@
+All Rights Reserved
+SPDX-License-Identifier: LicenseRef-All-Rights-Reserved
+
+Copyright (c) 2026 lWonJunl. All rights reserved.
+
+The original source code, documents, notes, data, and configuration authored
+by the copyright holder in this repository (the "Work") may not be copied,
+modified, distributed, published, or used commercially without the prior
+written permission of the copyright holder. The Work may not be used to train,
+fine-tune, or evaluate machine-learning models, to build datasets, or for
+text and data mining.
+
+1. THIRD-PARTY MATERIALS.
+   Course materials, textbooks, problem sets, institutional materials, and
+   third-party libraries, fonts, and assets are not covered by this notice and
+   remain subject to their owners' terms. Their presence in this repository
+   does not grant any right to use them.
+
+2. NO IMPLIED LICENSE.
+   If this repository is accidentally made public or otherwise exposed, that
+   exposure grants no license of any kind. Except for viewing and forking as
+   permitted by the hosting platform's terms of service, no rights are granted.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE WORK.
+
+4. PROJECT-SPECIFIC TERMS.
+   (a) Course materials. Lecture notes, slides, assignments, textbook
+       exercises, lab instructions, and exam questions of Dong-A
+       University courses belong to the university and its instructors
+       and are not part of the Work. Exam questions in particular may
+       not be reproduced or redistributed through this repository.
+   (b) Problem statements. Problem statements from Baekjoon Online Judge
+       and similar services belong to their authors and operators. The
+       Work covers only the author's own solutions.
+       Libraries used by the programs here (such as Pygame and Tkinter)
+       are not included and remain under their own licenses.
+   (c) Open-source contributions. Contributions to third-party projects
+       (such as Apache Airflow) remain under those projects' licenses.
+       This repository holds only records and notes about them.
+   (d) No misrepresentation. The Work may not be submitted or presented
+       as the work of anyone other than its author, including for
+       coursework, assessments, or competitions.
